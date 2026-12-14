@@ -83,7 +83,5 @@ samples, guidance on mobile development, and a full API reference.
 ### Paso 11.4 · Álbum, inicio y main
 <img src="screenshoots/R11-11.4.jpeg" width="700">
 
-## Paso 11.5 · Primera partida en modo demo
-|<img src="screenshoots/11.5-Escape.jpeg" width="150">|<img src="screenshoots/11.5-Escape2.jpeg" width="150">|
-|<img src="screenshoots/MiAlbum.jpeg" width="150">|<img src="screenshoots/Realidad.jpeg" width="150">|
+
 
